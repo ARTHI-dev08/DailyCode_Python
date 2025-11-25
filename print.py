@@ -1,0 +1,1 @@
+print("hello this function is used to print everything that are within the quotes")
